@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Sol Gestor MEI{% endblock %}</title><link rel="icon" href="/static/favicon.ico" sizes="any"><link rel="stylesheet" href="/static/tailwind.css"><link rel="stylesheet" href="/static/theme.css"></head>
+<body class="bg-zinc-50 text-zinc-950">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header bg-zinc-950"><div class="container header-inner"><a class="brand" href="/" aria-label="Página inicial Sol"><img class="brand-official" src="/static/sol-logo-demo.png" alt="Símbolo oficial da Sol"><span class="brand-name">SOL</span><span class="brand-meta">Gestor MEI<br>para contadores</span></a>
+<nav class="site-nav" aria-label="Principal"><a href="/"><svg class="sol-icon" aria-hidden="true"><use href="/static/vendor/lucide-sprite.svg#icon-house"></use></svg> Início</a><a href="/#ferramentas">Ferramentas grátis</a><a href="/#planos">Planos</a><a href="/login">Entrar</a><a class="btn btn-small" href="/cadastro">Solicitar acesso ↗</a></nav></div></header>
+<main class="main" id="conteudo">{% block content %}{% endblock %}</main>
+<footer class="footer"><div class="container footer-inner"><span>© Sol • Gestor MEI • Plataforma web para gestão contábil</span><span>Marca oficial Sol • Orientações fiscais devem ser conferidas</span></div></footer>
+<script src="/static/app.js" defer></script>{% if alpine_ready %}<script src="/static/alpine-components.js" defer></script><script src="/static/vendor/alpine-csp.min.js" defer></script>{% endif %}{% block scripts %}{% endblock %}</body></html>

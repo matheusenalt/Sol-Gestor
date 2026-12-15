@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}Verificação em duas etapas | Sol{% endblock %}
+{% block content %}<main class="container"><section class="panel">
+<h1>Verificação em duas etapas</h1>
+{% if setup %}<p>O Super Admin exige MFA. Use a API /auth/mfa/iniciar e /auth/mfa/confirmar com este desafio de configuração antes de entrar no painel.</p><p>Desafio de configuração: <code>{{ mfa_token }}</code></p>
+{% else %}{% if erro %}<p role="alert">{{ erro }}</p>{% endif %}
+<form action="/login/mfa" method="post"><input type="hidden" name="token" value="{{ mfa_token }}">
+<label>Código de seis dígitos ou código de recuperação <input name="codigo" autocomplete="one-time-code" required></label><button class="btn">Verificar</button></form>{% endif %}
+</section></main>{% endblock %}

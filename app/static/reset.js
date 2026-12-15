@@ -1,0 +1,2 @@
+document.getElementById('resetRequest')?.addEventListener('submit',async e=>{e.preventDefault();try{report((await api('/auth/recuperar-senha','POST',{email:e.target.email.value})).aviso)}catch(err){report(err.message)}});
+document.getElementById('resetConfirm')?.addEventListener('submit',async e=>{e.preventDefault();try{await api('/auth/redefinir-senha','POST',{token:e.target.token.value,nova_senha:e.target.nova_senha.value});report('Senha atualizada. Faça login novamente.')}catch(err){report(err.message)}});

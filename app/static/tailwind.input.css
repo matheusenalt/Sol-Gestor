@@ -1,0 +1,15 @@
+@theme {
+  --spacing: 0.25rem;
+  --color-zinc-50: #fafafa;
+  --color-zinc-100: #f4f4f5;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-950: #09090b;
+  --color-sol-graphite: #1b1a16;
+  --color-sol-gold: #f1a502;
+  --color-sol-orange: #e45825;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+@tailwind utilities;

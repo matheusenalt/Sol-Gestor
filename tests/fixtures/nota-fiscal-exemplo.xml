@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe><infNFe Id="NFe0000" versao="4.00"><ide><nNF>123</nNF><dhEmi>2026-10-20T10:00:00-03:00</dhEmi></ide><emit><CNPJ>99011001999970</CNPJ><xNome>FORNECEDOR EXEMPLO LTDA</xNome></emit><dest><CNPJ>99011002999914</CNPJ><xNome>EMPRESA CLIENTE FICTICIA</xNome></dest><det nItem="1"><prod><xProd>Produto exemplo</xProd></prod></det><total><ICMSTot><vNF>149.90</vNF></ICMSTot></total></infNFe></NFe></nfeProc>

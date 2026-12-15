@@ -1,0 +1,26 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+*.sqlite3
+*.db
+
+# Arquivos sensíveis e de backup
+*.sgbackup
+*.sgfiles
+*.pfx
+*.p12
+*.pem
+*.key
+*.aesgcm
+*.sgvault
+*.sgdoc
+*.sqlite
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+frontend/node_modules/
+frontend/package-lock.json.tmp
